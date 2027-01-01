@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use data from this repository, please cite the article below."
+type: dataset
+title: "TurkeyGeoData: Open GIS data and ArcGIS Pro tools for Türkiye"
+authors:
+  - family-names: Demir
+    given-names: Vahdettin
+    orcid: "https://orcid.org/0000-0002-6590-5658"
+repository-code: "https://github.com/Vahdettin-Demir/TurkeyGeoData"
+preferred-citation:
+  type: article
+  title: "Geometric Polygonal Trend Analysis: A Novel Geometry-Based Framework for Hydroclimatic Trend Detection in the Konya Closed Basin, Türkiye"
+  authors:
+    - family-names: Demir
+      given-names: Vahdettin
+      orcid: "https://orcid.org/0000-0002-6590-5658"
+  journal: Water
+  year: 2026
+  volume: 18
+  issue: 24
+  start: 3207
+  doi: 10.3390/w18243207
+  url: "https://doi.org/10.3390/w18243207"
